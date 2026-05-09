@@ -25,22 +25,25 @@ It is a responsive website with a futuristic UI, animations, and Dark/Light mode
 
 ---
 
-## creenshots
+## Screenshots
+### Hero Section (Dark)
+![Hero Dark](src/Design/Screenshots/img1.png)
 
+### Hero Section (Light)
+![Hero Light](src/Design/Screenshots/img.png)
+---
+
+## Figma Design
+
+[View Design on Figma](https://www.figma.com/design/8vbIPAcW5PoHWFEaT93pbh/Fitness-Landing?node-id=0-1&t=AqZ8Kv2ycRpw3Koy-1)
 
 ---
 
-##  Figma Design
-Paste your Figma link here:
-https://www.figma.com/file/XXXXX
-
----
-
-## 🚀 Run Project
+## Run Project
 npm install  
 npm run dev
 
 ---
 
-## 👩‍💻 Developer
+## Developer
 Eman Ibrahim

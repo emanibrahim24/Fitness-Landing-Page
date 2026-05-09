@@ -1,0 +1,87 @@
+/* ─── AURAFIT Design Tokens ─── */
+:root {
+  /* Colors */
+  --color-bg:           #06030f;
+  --color-bg-sec:       #0d0720;
+  --color-bg-dark:      #030208;
+
+  --color-violet:       #7c3aed;
+  --color-violet-bright:#a855f7;
+  --color-neon:         #d946ef;
+  --color-electric:     #c026d3;
+
+  --color-white:        #f8f4ff;
+  --color-muted:        #9d8fc2;
+
+  --color-glass:        rgba(124, 58, 237, 0.08);
+  --color-glass-border: rgba(168, 85, 247, 0.2);
+
+  /* Gradient shortcuts */
+  --grad-primary:  linear-gradient(135deg, #7c3aed 0%, #d946ef 100%);
+  --grad-text:     linear-gradient(90deg, #a855f7, #d946ef);
+  --grad-glow:     radial-gradient(circle, rgba(124,58,237,0.25) 0%, transparent 70%);
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'Syne', sans-serif;
+  --font-mono:    'Space Mono', monospace;
+
+  /* Spacing */
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  28px;
+  --space-lg:  48px;
+  --space-xl:  80px;
+  --space-2xl: 120px;
+
+  /* Border radius */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card:  0 4px 24px rgba(0,0,0,0.4);
+  --shadow-glow:  0 0 30px rgba(168,85,247,0.5), 0 8px 32px rgba(0,0,0,0.3);
+  --shadow-glow-lg: 0 0 50px rgba(168,85,247,0.8), 0 12px 40px rgba(0,0,0,0.4);
+
+  /* Transitions */
+  --trans-fast:   all 0.2s ease;
+  --trans-base:   all 0.3s ease;
+  --trans-slow:   all 0.5s ease;
+
+  /* Z-index scale */
+  --z-base:    1;
+  --z-float:   10;
+  --z-nav:     100;
+  --z-overlay: 9999;
+
+  /* Layout */
+  --max-width: 1200px;
+  --nav-height: 90px;
+  --section-pad: 120px 64px;
+}
+
+/* ─── Light mode overrides ─── */
+[data-theme="light"] {
+  /* Background colors - light and clean */
+  --color-bg:           #faf9ff;
+  --color-bg-sec:       #f8f6ff;
+  --color-bg-dark:      #1e0a3c;
+
+  /* Text colors - dark for contrast */
+  --color-white:        #1e0a3c;
+  --color-muted:        #6b5b95;
+
+  /* Glass effects for light mode */
+  --color-glass:        rgba(255, 255, 255, 0.7);
+  --color-glass-border: rgba(124, 58, 237, 0.15);
+
+  /* Shadows adapted for light backgrounds */
+  --shadow-card:        0 4px 24px rgba(30, 10, 60, 0.08);
+  --shadow-glow:        0 0 30px rgba(168, 85, 247, 0.3), 0 8px 32px rgba(30, 10, 60, 0.06);
+  --shadow-glow-lg:     0 0 50px rgba(168, 85, 247, 0.4), 0 12px 40px rgba(30, 10, 60, 0.08);
+
+  /* Glow gradient for light mode */
+  --grad-glow:          radial-gradient(circle, rgba(168,85,247,0.15) 0%, transparent 70%);
+}

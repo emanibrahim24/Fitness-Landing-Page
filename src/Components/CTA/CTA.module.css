@@ -1,0 +1,116 @@
+.section {
+  padding: var(--section-pad);
+  position: relative;
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 900px;
+  height: 500px;
+  background: radial-gradient(ellipse, rgba(124,58,237,0.2) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.inner {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Ticker */
+.tickerWrap {
+  overflow: hidden;
+  margin-bottom: 40px;
+  border-top: 1px solid rgba(168,85,247,0.2);
+  border-bottom: 1px solid rgba(168,85,247,0.2);
+  padding: 10px 0;
+}
+
+.ticker {
+  display: flex;
+  gap: 48px;
+  white-space: nowrap;
+  animation: ticker 14s linear infinite;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--color-violet-bright);
+}
+
+/* Headline */
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 5vw, 80px);
+  margin: 0 0 24px;
+  line-height: 1.05;
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 48px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.btnPrimary {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 2px;
+  padding: 18px 48px;
+  border-radius: var(--radius-pill);
+  background: var(--grad-primary);
+  color: #fff;
+  border: none;
+  box-shadow: 0 0 40px rgba(168,85,247,0.5), 0 12px 40px rgba(0,0,0,0.3);
+  transition: var(--trans-base);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 60px rgba(168,85,247,0.8);
+}
+
+.btnGhost {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 2px;
+  padding: 18px 40px;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  border: 1.5px solid rgba(168,85,247,0.35);
+  transition: var(--trans-base);
+}
+
+.btnGhost:hover {
+  background: rgba(124,58,237,0.12);
+  border-color: rgba(168,85,247,0.7);
+}
+
+/* Trust badges */
+.trust {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-family: var(--font-body);
+  font-size: 13px;
+}

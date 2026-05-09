@@ -1,0 +1,82 @@
+/* ─── AURAFIT Responsive Breakpoints ─── */
+/* Desktop-first approach */
+
+/* ── Large Desktop ≥ 1400px ── */
+@media (min-width: 1400px) {
+  :root { --max-width: 1300px; }
+}
+
+/* ── Tablet Landscape ≤ 1024px ── */
+@media (max-width: 1024px) {
+  :root { --section-pad: 80px 40px; }
+
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+  }
+  .hero-left { padding-right: 0 !important; }
+  .hero-left .hero-buttons,
+  .hero-left .hero-social-proof { justify-content: center; }
+  .hero-right { display: none !important; }
+
+  .hero-stats-bar {
+    margin: 40px 40px 0 !important;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+/* ── Tablet Portrait ≤ 768px ── */
+@media (max-width: 768px) {
+  :root { --section-pad: 60px 24px; }
+
+  /* Nav */
+  .navbar-links { display: none !important; }
+  .navbar-inner { padding: 20px 24px !important; }
+
+  /* Hero */
+  .hero-headline { font-size: clamp(52px, 12vw, 72px) !important; }
+  .hero-stats-bar {
+    grid-template-columns: 1fr 1fr !important;
+    margin: 40px 24px 0 !important;
+  }
+
+  /* Features */
+  .features-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .features-section { padding: 60px 24px !important; }
+
+  /* CTA */
+  .cta-section { padding: 60px 24px !important; }
+  .cta-card { padding: 48px 28px !important; }
+  .cta-buttons { flex-direction: column; align-items: center; }
+
+  /* Footer */
+  .footer-top-grid {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+  }
+  .footer-inner { padding: 60px 24px 32px !important; }
+}
+
+/* ── Mobile ≤ 480px ── */
+@media (max-width: 480px) {
+  .hero-headline { font-size: clamp(44px, 14vw, 60px) !important; }
+  .hero-buttons  { flex-direction: column; width: 100%; }
+  .hero-buttons button { width: 100%; justify-content: center; }
+
+  .stat-value { font-size: 32px !important; }
+
+  .hero-stats-bar {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .cta-title { font-size: clamp(40px, 12vw, 60px) !important; }
+}

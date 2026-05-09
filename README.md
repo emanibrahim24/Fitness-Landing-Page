@@ -30,7 +30,7 @@ It is a responsive website with a futuristic UI, animations, and Dark/Light mode
 ![Hero Dark](src/Design/Screenshots/img1.png)
 
 ### Hero Section (Light)
-![Hero Light](src/Design/Screenshots/img.png)
+![Hero Light](src/Design/Screenshots/img6.png)
 ---
 
 ## Figma Design
